@@ -27,8 +27,8 @@ I'll now show you how to set and verify the password. Don't use Phantomdrive for
 
 You don't have to follow these next steps, but I suggest that you do.
 
-7. Create a file containing some known text.
-8. Remove the drive and repeat steps 3 through 6. Ensure that your text file contains the text you wrote.
+7. Create a file containing some known text on your newly unlocked device (right after step 6)
+8. Remove the drive, insert it again, and repeat steps 3 through 6. Ensure that your text file contains the text you wrote.
 
 You have now verified that your password is working and that you didn't make a typo when you first set it.
 
