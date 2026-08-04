@@ -8,7 +8,7 @@ To ensure the best experience, I suggest following the guide below.
 
 Phantomdrive doesn't ship with an SD card, so you need to install one yourself. Open the case by gently inserting a flat blade near the USB port and turning it sideways; you should feel a slight pop. Then move the blade around to the back and repeat. Be gentle to avoid damaging the case.
 
-<img width="873" height="373" alt="image" src="https://github.com/user-attachments/assets/7c1cb84e-9fbb-4d3b-9b64-61689d4f3ac5" />
+<img width="173" height="373" alt="image" src="https://github.com/user-attachments/assets/8bdc8522-97d6-47fc-9674-48baa2591f6c" />
 
 The SD card can be inserted normally, and the case should press back together. You need to use an SD card with a capacity of 16 GB or greater.
 
