@@ -1,4 +1,8 @@
-![Logo_white.png](https://github.com/o7-machinehum/phantomdrive/blob/master/img/Logo_white.png)
+```html
+<p align="center">
+  <img src="https://raw.githubusercontent.com/o7-machinehum/phantomdrive/master/img/Logo_white_big.png" alt="Phantomdrive logo">
+</p>
+```
 
 # Getting Started
 
