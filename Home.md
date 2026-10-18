@@ -16,27 +16,49 @@ The SD card can be inserted normally, and the case should press back together. Y
 
 ## Setting the Password
 
-I'll now show you how to set and verify the password. Don't use Phantomdrive for important data until you've verified that your password is correct.
+Don't store important data until you've verified your password using the steps below. Use a plain-text editor with caching, autosave, backups and session recovery disabled.
 
-1. Insert Phantomdrive. You should see an 8 GB drive.
-2. Format it using your preferred filesystem. I use FAT32, but ext4 should work fine as well.
-3. Mount the disk and open a text file. **Important Note:** If your text editor uses file caching, disable this feature.
-4. In this file, type "password:YourPasswordHere" and choose a good password.
-5. Save the file. You need to wait around 30 seconds for the key to be derived, so be patient.
-6. You should now see the remainder of your disk. You need to format this section as well. Everything is now being encrypted and decrypted in place.
+### Windows
 
-You don't have to follow these next steps, but I suggest that you do.
+1. Plug in Phantomdrive. For first-time setup, choose **Format disk** and check that the capacity is **8 GB**. Select **FAT32**, leave **Quick Format** checked, and click **Start**.
 
-7. Create a file containing some known text on your newly unlocked device (right after step 6)
-8. Remove the drive, insert it again, and repeat steps 3 through 6. Ensure that your text file contains the text you wrote.
+   ![Windows prompt to format the drive](images/windows/1.png)
+   ![Format settings for the 8 GB drive](images/windows/2.png)
 
-You have now verified that your password is working and that you didn't make a typo when you first set it.
+2. If the drive is missing from File Explorer, search the Start menu for **disk** and open **Create and format hard disk partitions** (**Disk Management**). Right-click Phantomdrive's volume (**8 GB** before unlocking) and choose **Change Drive Letter and Paths > Add**. Select an unused drive letter, such as **E:**, and click **OK**.
+
+   ![Finding Disk Management in the Start menu](images/windows/3.png)
+   ![Drive letter settings in Disk Management](images/windows/4.png)
+
+3. Open the drive in File Explorer. Right-click inside it, choose **New > Text Document**, and open the file in Notepad. Type `password:YourPasswordHere`, replacing `YourPasswordHere` with your own strong password, then save the file to the drive. The file can be named anything.
+
+   ![Entering the password in Notepad](images/windows/5.png)
+
+4. Leave the drive plugged in and wait about **30 seconds**. It will reconnect and show the encrypted storage. **On first-time setup only**, format this newly unlocked volume before using it. If it is missing from File Explorer, repeat step 2 for the newly unlocked volume.
+
+5. If Windows asks to scan and fix the drive after unlocking, choose **Continue without scanning**.
+
+   ![Continue without scanning the drive](images/windows/6.png)
+
+### Linux / macOS
+
+1. Plug in Phantomdrive. For first-time setup, format the visible **8 GB** volume; FAT32 is a simple choice. Mount it.
+2. Create a plain-text file on that volume containing `password:YourPasswordHere`. Replace `YourPasswordHere` with your own strong password and save the file.
+3. Leave the drive plugged in and wait about **30 seconds**. It will reconnect and show the encrypted storage. **On first-time setup only**, format this newly unlocked volume, then mount it.
+
+### Verify your password
+
+1. Save a file containing some known text on the unlocked drive.
+2. Safely eject the drive, unplug it, and plug it back in.
+3. Repeat the unlocking process (without the drive formatting) and ensure your data is on the encrypted drive.
+
+If you're asked to format the encrypted volume on the second or any later unlock, something went wrong. **Cancel the format prompt**, unplug Phantomdrive, plug it back in, and try unlocking again with the same password.
 
 ## Firmware Versions
 
-The most recent firmware version can be [found here](https://github.com/o7-machinehum/phantomdrive/releases). At the time of writing, all shipped devices are running "v1.2 phantomdrive_xts_100k.elf".
+The most recent firmware version can be [found here](https://github.com/o7-machinehum/phantomdrive/releases) and there's a web flasher [here](https://o7-machinehum.github.io/web-flasher-phantomdrive/)
 
-Reading the release notes will help you decide whether you want to change the firmware. **Important Note:** Please don't change the firmware without backing up your data.
+**Important Note:** Please don't change the firmware without backing up your data.
 
 ## Data Recovery / Crypto Strength
 
