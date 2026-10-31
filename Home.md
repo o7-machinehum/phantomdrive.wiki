@@ -34,6 +34,10 @@ These steps are for the most recent firmware, please update, ensure to backup an
 
 4. On first-time setup only, format the newly unlocked storage before using it.
 
+   - **Windows:** Follow [Formatting the unlocked drive on Windows](Windows-Formatting).
+   - **macOS:** Open **Disk Utility > View > Show All Devices**, select the newly unlocked Phantomdrive device, and choose **Erase**. Select your preferred filesystem and partition scheme.
+   - **Linux:** Use **Disks** or your partition manager to create a partition table and a partition with your preferred filesystem on the newly unlocked device, then mount it.
+
 5. Before adding important data, save a test file. Safely eject, unplug and reconnect Phantomdrive, it it locked again. Repeat steps **1–3** with the same password and check that you can read the test file.
 
 ## Unlocking after setup
