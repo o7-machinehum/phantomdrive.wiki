@@ -4,62 +4,47 @@
 
 # Getting Started
 
-To ensure the best experience, I suggest following the guide below.
+These steps are for the most recent firmware, please update, ensure to backup any data before a firmware update.
+
+- Update Firmware [Firmware Releases](https://github.com/o7-machinehum/phantomdrive/releases).
+- Web flasher: [Web Flasher](https://o7-machinehum.github.io/web-flasher-phantomdrive/).
 
 ## Installing an SD Card
 
-Phantomdrive doesn't ship with an SD card, so you need to install one yourself. Open the case by gently inserting a flat blade near the USB port and turning it sideways; you should feel a slight pop. Then move the blade around to the back and repeat. Be gentle to avoid damaging the case.
+- Use an SD card of **16 GB or greater** (not included).
+- Gently twist a flat blade near the USB port to open the case, then repeat at the back. Insert the card and press the case together.
 
 <img width="673" height="373" alt="image" src="https://github.com/user-attachments/assets/240cd226-02b8-4bcb-bff9-a88a5655a9ec" />
 
-The SD card can be inserted normally, and the case should press back together. You need to use an SD card with a capacity of 16 GB or greater.
+- Back up any existing card data before using it in Phantomdrive.
 
-## Setting the Password
+## First-time setup
 
-Don't store important data until you've verified your password using the steps below. Use a plain-text editor with caching, autosave, backups and session recovery disabled.
+1. Plug in Phantomdrive and open its volume in your file manager. Phantomdrive automatically formats this volume as FAT32, so it is ready to use.
 
-### Windows
+2. Open a plain-text editor with autosave, backups and recovery disabled. Type the line below, replacing `YourPasswordHere` with your password, and save the file directly on Phantomdrive. Any filename works.
 
-1. Plug in Phantomdrive. For first-time setup, choose **Format disk** and check that the capacity is **8 GB**. Select **FAT32**, leave **Quick Format** checked, and click **Start**.
-
-   ![Windows prompt to format the drive](images/windows/1.png)
-   ![Format settings for the 8 GB drive](images/windows/2.png)
-
-2. If the drive is missing from File Explorer, search the Start menu for **disk** and open **Create and format hard disk partitions** (**Disk Management**). Right-click Phantomdrive's volume (**8 GB** before unlocking) and choose **Change Drive Letter and Paths > Add**. Select an unused drive letter, such as **E:**, and click **OK**.
-
-   ![Finding Disk Management in the Start menu](images/windows/3.png)
-   ![Drive letter settings in Disk Management](images/windows/4.png)
-
-3. Open the drive in File Explorer. Right-click inside it, choose **New > Text Document**, and open the file in Notepad. Type `password:YourPasswordHere`, replacing `YourPasswordHere` with your own strong password, then save the file to the drive. The file can be named anything.
+   ```text
+   password:YourPasswordHere
+   ```
 
    ![Entering the password in Notepad](images/windows/5.png)
 
-4. Leave the drive plugged in and wait about **30 seconds**. It will reconnect and show the encrypted storage. **On first-time setup only**, format this newly unlocked volume before using it. If it is missing from File Explorer, repeat step 2 for the newly unlocked volume.
+3. Leave Phantomdrive plugged in and wait around 30 seconds. It reconnects with the encrypted storage unlocked and deletes the password file.
 
-5. If Windows asks to scan and fix the drive after unlocking, choose **Continue without scanning**.
+4. On first-time setup only, format the newly unlocked storage before using it.
 
-   ![Continue without scanning the drive](images/windows/6.png)
+5. Before adding important data, save a test file. Safely eject, unplug and reconnect Phantomdrive, it it locked again. Repeat steps **1–3** with the same password and check that you can read the test file.
 
-### Linux / macOS
+## Unlocking after setup
 
-1. Plug in Phantomdrive. For first-time setup, format the visible **8 GB** volume; FAT32 is a simple choice. Mount it.
-2. Create a plain-text file on that volume containing `password:YourPasswordHere`. Replace `YourPasswordHere` with your own strong password and save the file.
-3. Leave the drive plugged in and wait about **30 seconds**. It will reconnect and show the encrypted storage. **On first-time setup only**, format this newly unlocked volume, then mount it.
+Repeat steps **1–3** with the same password. Safely eject before unplugging; unplugging locks the drive again.
 
-### Verify your password
+If asked to format after a later unlock, cancel the prompt, unplug, reconnect and try the same password again.
 
-1. Save a file containing some known text on the unlocked drive.
-2. Safely eject the drive, unplug it, and plug it back in.
-3. Repeat the unlocking process (without the drive formatting) and ensure your data is on the encrypted drive.
-
-If you're asked to format the encrypted volume on the second or any later unlock, something went wrong. **Cancel the format prompt**, unplug Phantomdrive, plug it back in, and try unlocking again with the same password.
-
-## Firmware Versions
-
-The most recent firmware version can be [found here](https://github.com/o7-machinehum/phantomdrive/releases) and there's a web flasher [here](https://o7-machinehum.github.io/web-flasher-phantomdrive/)
-
-**Important Note:** Please don't change the firmware without backing up your data.
+- If Windows offers to scan and fix the drive after unlocking, choose **Continue without scanning**.
 
 ## Data Recovery / Crypto Strength
 
-If your device is broken or you want to verify that data is actually encrypted on the device, please look at [this section](https://github.com/o7-machinehum/phantomdrive/tree/master/test). Before recovery, you will need two things: your unique device salt and, of course, your password. There are notes explaining how to extract the salt from the device; you may wish to back it up.
+- See the [recovery and crypto notes](https://github.com/o7-machinehum/phantomdrive/tree/master/test).
+- Recovery needs your password and unique device salt. Follow those notes to extract and back up the salt.
